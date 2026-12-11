@@ -1,0 +1,22 @@
+.prospect-notice {
+  margin: 0;
+  padding: .36rem var(--edge);
+  background: var(--wine);
+  color: #f2ded3;
+  text-align: center;
+  font-size: .78rem;
+}
+
+.wordmark {
+  font-size: clamp(2.4rem, 4.1vw, 3.4rem);
+}
+
+@media (min-width: 821px) and (max-width: 1030px) {
+  .wordmark {
+    gap: .65rem;
+  }
+
+  .wordmark span {
+    padding-left: .65rem;
+  }
+}

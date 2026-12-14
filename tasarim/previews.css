@@ -1,6 +1,6 @@
 /* Shared identity rules for personalized previews. */
 .preview .wordmark { min-width: 0; font-size: clamp(1.85rem, 3.1vw, 3.15rem); overflow-wrap: anywhere; }
-.preview .wordmark span { flex: 0 0 7em; }
+.preview .wordmark span { flex: 0 0 auto; max-width: 9.1em; overflow-wrap: normal; }
 .design-notice { padding: .42rem var(--edge); font-size: .79rem; font-weight: 500; text-align: center; background: var(--sand); color: var(--body); }
 .theme-ada {
   --ink: #173b34; --wine: #234c43; --cream: #f7f8ec; --sand: #e8eddb;
